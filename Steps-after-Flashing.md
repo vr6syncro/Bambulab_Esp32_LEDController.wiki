@@ -1,12 +1,28 @@
-WIP!
+Connect your smartphone to the controller.
 
-Wifi AP password is: `password`
+Search for the access point: "Bambulab_Esp32_LEDController".
 
-Username is always: `bblp`
-Port is always: `8883`
+The WiFi AP password is: “password”.
 
-IP is your Printer IP Adress
-Serial is your Printer Serial Number
-Access Code is the Printer Access Code
+Connect the controller to your WiFi. Make sure there is sufficient signal strength.
 
-IP, Serial and Access Code can be found in the Printer Screen.
+Enter your SSID and your password.
+
+(Optional but recommended)
+
+Now enter your MQTT access data a little further down.
+
+The username is always: "bblp".
+Port is always: "8883".
+
+IP is the IP address of your printer
+Serial is the serial number of your printer
+The access code is the printer access code
+
+IP, serial number and access code can be found in the printer screen.
+
+Now save and let the controller restart.
+
+Now it should connect to the WiFi and the MQTT.
+
+After starting, there are always a few logs on the console.
