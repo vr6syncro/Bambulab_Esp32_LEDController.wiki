@@ -1,12 +1,11 @@
-How is the firmware uploaded to the controller.
+How is the firmware uploaded to the controller?
 
-The easiest way is to use the Web Flasher.
+The easiest way is with the Web Flasher.
 
-This can be found here: [Webflasher](https://vr6syncro.de/programmer/esp32.html)
+You can find it here: [Webflasher](https://vr6syncro.de/programmer/esp32.html)
 
-Placeholder....
+If updates are available, you can install them on the device via OTA.
+Simply download the .bin from the Github release.
 
 
-
-
-If you like to compile the code yourself, you certainly know what you are doing.
+If you enjoy compiling the code yourself, then you certainly know what you're doing.
