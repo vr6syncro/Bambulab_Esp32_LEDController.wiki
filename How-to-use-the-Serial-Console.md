@@ -6,3 +6,4 @@ Possible console commands are:
 * debug on - Turning debug output on
 * debug off - Turning debug output off
 * config - Configure MQTT Setting with the Console
+* brightness 64 - set the LED Brightness to 64, change 64 to a value you want
