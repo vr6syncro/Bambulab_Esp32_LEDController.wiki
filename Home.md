@@ -1,3 +1,4 @@
 Welcome to the Bambulab_Esp32_LEDController wiki!
 
-Here is a guide. But it is still being worked on.
+
+![](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/blob/main/wiki/titelbild_transparent.png)
