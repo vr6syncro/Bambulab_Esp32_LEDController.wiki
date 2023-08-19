@@ -1,3 +1,5 @@
+# Connect to your device IP Adress.
+
 # Main Page 
 
 You can update the Controller over OTA and see many other Informations.
