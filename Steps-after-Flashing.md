@@ -28,3 +28,5 @@ Now save and let the controller restart.
 Now it should connect to the WiFi and the MQTT.
 
 After starting, there are always a few logs on the console.
+It should look like this:
+![](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/blob/main/wiki/ConsoleOutput.png)
