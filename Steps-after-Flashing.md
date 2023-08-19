@@ -6,6 +6,8 @@ The WiFi AP password is: `password`.
 
 Connect the controller to your WiFi. Make sure there is sufficient signal strength.
 
+While connected to the device navigate to `192.168.4.1`
+
 Enter your SSID and your password.
 
 (Optional but recommended)
