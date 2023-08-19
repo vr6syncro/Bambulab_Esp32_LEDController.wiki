@@ -1,3 +1,5 @@
+# Main Page 
+
 You can update the Controller over OTA and see many other Informations.
 
 ![](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/blob/main/wiki/WelcomePage.png)
@@ -11,6 +13,8 @@ You can configure the device with the config Button on the top right.
 
 
 ***
+
+# Printer Informations
 
 
 ![](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/blob/main/wiki/PrinterInformation.png)
