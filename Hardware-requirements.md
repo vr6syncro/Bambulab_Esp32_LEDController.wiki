@@ -4,3 +4,6 @@ Here is a list of components you will need:
 * WS2812B LED Strip and cut 6 Leds out - If you compile yourself you can adapt the config to another strip.
 * Wire
 * USB Cable
+* A Screw and a Nut
+
+Also a 3D Printer to Print the Case :)
