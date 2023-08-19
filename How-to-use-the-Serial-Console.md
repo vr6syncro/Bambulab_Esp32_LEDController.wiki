@@ -13,3 +13,5 @@ Possible console commands are:
 Output example:
 
 ![](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/blob/main/wiki/ConsoleOutput.png)
+
+If the device is working as it should you only see a . every few seconds. 
