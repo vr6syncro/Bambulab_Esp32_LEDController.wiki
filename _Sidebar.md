@@ -1,4 +1,4 @@
-* [Home](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki)
+* ### [Home](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki)
 * [Hardware Requirements](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki/Hardware-requirements)
 
 # Initial Setup and Updating
