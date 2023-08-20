@@ -13,6 +13,7 @@
 # Homepage Informations
 
 * [The Device Webpage](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki/Website)
+* [OBS Overlay](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki/OBS-Overlay)
 
 # More Infos
 
