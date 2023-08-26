@@ -1,4 +1,4 @@
-How do I connect the LED Strip.
+## How do I connect the LED Strip.
 
 The LED Strip Data wire is connected to the ESP32 Pin16 (GPIO16).
 This pin is also often referred to as DIN on the LED strip.
