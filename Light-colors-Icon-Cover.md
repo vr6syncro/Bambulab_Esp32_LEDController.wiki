@@ -1,19 +1,19 @@
 Here you can see an overview of how the leds are controlled.
 
-## V2.1
+# V2.1
 
-### Wifi Icon
+## Wifi Icon
 
 Orange - connecting to Wifi
 Yellow - connecting to MQTT
 Green - connection is working and connected
 
-### HMS
+## HMS
 
 White - No HMS Errors
 Red - HMS Error detected (you can see the details on the http://deviceip/info page)
 
-### Calibration
+## Calibration
 
 White - no calibration
 Blue - some calibration is going on
@@ -21,34 +21,34 @@ Blue - some calibration is going on
 
 **The icons on the left are always controlled in cases and therefore I explain them differently here than the others.**
 
-### Printer IDLE
+## Printer IDLE
 
 All White
 
-### Printing
+## Printing
 
 All Green
 
-### Calibration for Bed
+## Calibration for Bed
 
 Bed Blue
 
-### Calibration Printhead
+## Calibration Printhead
 
 Printhead Blue
 
-### Heating up Bed
+## Heating up Bed
 
 Bed Orange
 
-### Printer Pause
+## Printer Pause
 
 All Yellow
 
-### Finish Print
+## Finish Print
 
 Rainbow Effect (remains until a new print starts or the printer is switched off and on again)
 
-### unknown gcode state
+## unknown gcode state
 
 Purple (means that there are not implemented things on the mqtt for this value or wrong value is send)
