@@ -18,4 +18,6 @@
 # More Infos
 
 * [Icon Cover lights](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki/Light-colors-Icon-Cover)
+* [Strip Mode](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki/Strip-Mode)
 * [Additional Informations](https://github.com/vr6syncro/Bambulab_Esp32_LEDController/wiki/Additional-Info)
+
