@@ -18,7 +18,7 @@ The username is always: `bblp`.
 Port is always: `8883`.
 
 IP is the IP address of your printer
-Serial is the serial number of your printer
+Serial is the serial number of your printer, please enter in capital letters
 The access code is the printer access code
 
 IP, serial number and access code can be found in the printer screen.
